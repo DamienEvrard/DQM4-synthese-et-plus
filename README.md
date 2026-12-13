@@ -45,27 +45,13 @@ Le champ **Ajouter un talent...** permet de rechercher et d'ajouter les talents 
 
 ### Options de planification des talents
 
-  -----------------------------------------------------------------------
-  Option                              Utilité
-  ----------------------------------- -----------------------------------
-  **Synthétisés : tous leurs talents  Prend en compte tous les talents
-  naturels**                          naturels des monstres synthétisés
-                                      dans la planification.
+| Option                                                                   | Utilité                                                                                                            |
+|--------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
+| **Synthétisés : tous leurs talents naturels**                            | Prend en compte tous les talents naturels des monstres synthétisés dans la planification.                          |
+| **Privilégier la somme des points des 2 parents (talents à niveau max)** | Favorise les solutions où les deux parents apportent ensemble les points nécessaires aux talents à faire évoluer.  |
+| **Un seul talent à faire évoluer par monstre**                           | Limite la planification à un seul talent à faire évoluer sur chaque monstre.                                       |
+| **Talents max par monstre**                                              | Définit le nombre maximal de talents pris en compte pour un monstre. La valeur est comprise entre 1 et 5.          |
 
-  **Privilégier la somme des points   Favorise les solutions où les deux
-  des 2 parents (talents à niveau     parents apportent ensemble les
-  max)**                              points nécessaires aux talents à
-                                      faire évoluer.
-
-  **Un seul talent à faire évoluer    Limite la planification à un seul
-  par monstre**                       talent à faire évoluer sur chaque
-                                      monstre.
-
-  **Talents max par monstre**         Définit le nombre maximal de
-                                      talents pris en compte pour un
-                                      monstre. La valeur est comprise
-                                      entre 1 et 5.
-  -----------------------------------------------------------------------
 
 Ces réglages influencent la solution calculée. Si vous les modifiez après avoir généré l'arbre, cliquez de nouveau sur **Générer l'arbre** pour recalculer le résultat.
 
