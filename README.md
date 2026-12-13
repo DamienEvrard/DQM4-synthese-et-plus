@@ -151,6 +151,7 @@ Les compétences sont repliées par défaut : cliquez sur leur intitulé pour af
 
 - Enregistrer des arbres de synthese
 - Onglet pourun calculateur d'arbres d'optimisation de monstre (max stat)
+- Afficher le niveau recommandé des parents pour faire évoluer le talent
 - Affichage des conditions de syntheses
 - ???
 
