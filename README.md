@@ -193,7 +193,8 @@ L'interface adapte l'affichage aux petits écrans. Le bouton **Panneau** permet 
 ------------------------------------------------------------------------
 ## To Be Done
 
-- Arbre d'optimisation de monstre
+- Enregistrer des arbres de synthese
+- Onglet pourun calculateur d'arbres d'optimisation de monstre (max stat)
 - Affichage des conditions de syntheses
 - ???
 
