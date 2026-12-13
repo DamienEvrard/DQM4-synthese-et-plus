@@ -151,7 +151,6 @@ Les compétences sont repliées par défaut : cliquez sur leur intitulé pour af
 
 - Enregistrer des arbres de synthese
 - Afficher le niveau recommandé des parents pour faire évoluer le talent
-- Affichage des conditions de syntheses
 - ???
 
 ------------------------------------------------------------------------
