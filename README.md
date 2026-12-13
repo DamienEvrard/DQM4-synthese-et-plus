@@ -12,8 +12,6 @@ Cet outil permet de préparer la synthèse d'un monstre cible, de visualiser les
 -   [Explorer les monstres](#explorer-les-monstres)
 -   [Consulter les traits](#consulter-les-traits)
 -   [Consulter les talents](#consulter-les-talents)
--   [Navigation et affichage](#navigation-et-affichage)
--   [Conseils d'utilisation](#conseils-dutilisation)
 
 ## Démarrer
 
@@ -147,34 +145,6 @@ La fiche d'un talent présente :
 
 Les compétences sont repliées par défaut : cliquez sur leur intitulé pour afficher leur description et leurs détails.
 
-## Navigation et affichage
-
-### Dans l'arbre
-
--   **Déplacer l'arbre** : cliquez-glissez dans la zone de l'arbre.
--   **Zoomer / dézoomer** : utilisez la molette de la souris.
--   **Afficher ou masquer le panneau latéral** : utilisez le bouton**Panneau**.
--   **Afficher les détails d'un monstre** : cliquez sur sa carte.
--   **Fermer les détails** : utilisez la croix du panneau.
-
-Le zoom est limité afin de conserver une échelle de lecture exploitable.
-
-### Thème
-
-Le bouton **◐** permet de basculer entre le thème clair et le thème sombre. Le choix du thème est conservé dans le navigateur.
-
-### Sur mobile
-
-L'interface adapte l'affichage aux petits écrans. Le bouton **Panneau** permet d'ouvrir ou de fermer le panneau des paramètres. Dans les onglets Monstres, Traits et Talents, sélectionnez un élément pour afficher sa fiche ; le bouton **Liste** permet de revenir aux résultats.
-
-## Conseils d'utilisation
-
--   Commencez par sélectionner le monstre cible et les zones réellement accessibles dans votre progression.
--   Ajoutez uniquement les talents indispensables à votre objectif :cela facilite la lecture de l'arbre.
--   Si une branche semble trop complexe, essayez de modifier les options de transmission des talents puis régénérez l'arbre.
--   Consultez les fiches des monstres pour vérifier leurs talents naturels, leurs zones de recrutement et leurs recettes.
--   Utilisez les onglets **Monstres**, **Traits** et **Talents** pour explorer les données sans avoir à générer un arbre.
--   Après toute modification des paramètres de calcul, régénérez l'arbre pour appliquer les nouveaux choix.
 
 ------------------------------------------------------------------------
 ## To Be Done
