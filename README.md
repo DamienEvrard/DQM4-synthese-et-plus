@@ -191,6 +191,13 @@ L'interface adapte l'affichage aux petits écrans. Le bouton **Panneau** permet 
 -   Après toute modification des paramètres de calcul, régénérez l'arbre pour appliquer les nouveaux choix.
 
 ------------------------------------------------------------------------
+## To Be Done
+
+- Arbre d'optimisation de monstre
+- Affichage des conditions de syntheses
+- ???
+
+------------------------------------------------------------------------
 
 Programme rendu possible grace au super travail de [MetalKid](https://github.com/MetalKid/Databases/tree/main/DragonQuestMonsters4) comme toujour.
 On le remerci grandement et les autres également s'il y en a mais que ne sont pas cités!
