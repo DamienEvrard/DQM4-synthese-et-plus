@@ -149,7 +149,6 @@ Les compétences sont repliées par défaut : cliquez sur leur intitulé pour af
 ------------------------------------------------------------------------
 ## To Be Done
 
-- Enregistrer des arbres de synthese
 - Afficher le niveau recommandé des parents pour faire évoluer le talent
 - ???
 
